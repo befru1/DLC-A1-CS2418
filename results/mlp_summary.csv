@@ -1,0 +1,11 @@
+Metric,Value
+Training samples,1539412.0
+Validation samples,329874.0
+Input features,62.0
+Trainable parameters,57345.0
+Best seed,42.0
+Best validation AP,0.998390317584646
+Mean validation AP,0.9983678203323841
+Standard deviation,1.9736048485249997e-05
+Total training time (s),528.2913729579886
+Inference per 10000 flows (ms),4.082737532250273

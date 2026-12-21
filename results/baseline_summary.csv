@@ -1,0 +1,3 @@
+Model,Validation PR-AUC (AP),Training Time (s)
+Logistic Regression,0.9712190650996984,13.306865416001529
+HistGradientBoosting,0.9998984018983174,12.6676755840017
