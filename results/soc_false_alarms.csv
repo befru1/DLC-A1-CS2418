@@ -1,0 +1,4 @@
+Model,FPR (%),Daily Flows,Estimated False Alarms,If All Flows Benign
+Logistic Regression,1.2714396647664852,1000000,10771,12714
+Gradient Boosting,0.02934366803007368,1000000,249,293
+MLP,0.2590831177289432,1000000,2195,2591

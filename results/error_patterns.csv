@@ -1,0 +1,7 @@
+Family,Result,Count,Median_duration_us,Median_packets
+BENIGN,FP,82,1052.5,3.0
+BENIGN,TN,279365,59439.0,4.0
+Bot,FN,102,997213.0,6.0
+Bot,TP,117,75114.0,7.0
+DoS Hulk,FN,75,252.0,2.0
+DoS Hulk,TP,25747,86666503.0,13.0
